@@ -1,0 +1,1 @@
+You can find detailed documentation here: https://docs.petarmc.com/fish-tracker
