@@ -1,1 +1,1 @@
-Welcome to the fish-tracker wiki!
+You can find detailed documentation here: https://docs.petarmc.com/fish-tracker
